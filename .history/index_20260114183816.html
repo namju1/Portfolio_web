@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="남주성 - 프론트엔드 개발자 포트폴리오. React, Next.js, JavaScript 전문 개발자입니다.">
+    <title>남주성 | Frontend Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">JuSeong's Portfolio</a>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-greeting">안녕하세요, 저는</span>
+                <h1 class="hero-title">
+                    <span class="name-highlight">남주성</span>입니다
+                </h1>
+                <h2 class="hero-subtitle">프론트엔드 개발자</h2>
+                <p class="hero-description">
+                    본질에 집중하는 프론트엔드 개발자<br>
+                    사용자 경험을 최우선으로 생각합니다
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>프로젝트 보기</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">소개</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-info-grid">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">이름</span>
+                            <span class="info-value">남주성</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">생년월일</span>
+                            <span class="info-value">2000.04.13</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">위치</span>
+                            <span class="info-value">부산광역시</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">학력</span>
+                            <span class="info-value">동의대학교 컴퓨터공학과</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">이메일</span>
+                            <span class="info-value">zhvl127@naver.com</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">연락처</span>
+                            <span class="info-value">010-9607-7870</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <span class="info-label">GitHub</span>
+                            <span class="info-value"><a href="https://github.com/namju1" target="_blank" style="color: inherit; text-decoration: none;">github.com/namju1</a></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-description">
+                    <div class="description-card">
+                        <h3>🚀 성장과정</h3>
+                        <p class="quote">"지금 이 순간, 바로 시작하자"</p>
+                        <p>
+                            누구가든 어떤 것 시도해보고 싶다는 생각을 가질 때 "이건 지금 굳이 할 필요 있어 해" 라는 생각을 버리고
+                            지금 이 순간 바로 시작하는 것을 중요하게 생각합니다. 새로운 것을 시도하는 것에 항상 열려 있습니다.
+                        </p>
+                    </div>
+                    <div class="description-card">
+                        <h3>💡 성격의 장점</h3>
+                        <p class="quote">"중요한건 꺾이지 않는 마음"</p>
+                        <p>
+                            새로운 것을 배우는데 주저하지 않습니다. 그리고 주어진 일에 대해서는 최선을 다해 결과를 만들어내기 위해 노력합니다.
+                            긍정적인 마음을 바탕으로 어려운 상황에서도 그것을 극복할 수 있도록 노력합니다.
+                        </p>
+                    </div>
+                    <div class="description-card">
+                        <h3>🎯 가치관</h3>
+                        <p class="quote">"맡은 일에 최선을 다하는 것이 중요하다"</p>
+                        <p>
+                            맡은 일에 최선을 다하는 것은 저의 가장 중요한 가치 중 하나입니다.
+                            이는 팀의 목표 달성에도 긍정적인 영향을 미칠 것으로 생각합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Skills</span>
+                <h2 class="section-title">기술 스택</h2>
+            </div>
+            <div class="skills-content">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Language</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag javascript">JavaScript</span>
+                        <span class="skill-tag typescript">TypeScript</span>
+                        <span class="skill-tag python">Python</span>
+                        <span class="skill-tag java">Java</span>
+                        <span class="skill-tag csharp">C#</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag react">React</span>
+                        <span class="skill-tag nextjs">Next.js</span>
+                        <span class="skill-tag html">HTML5</span>
+                        <span class="skill-tag css">CSS3</span>
+                        <span class="skill-tag tailwind">Tailwind CSS</span>
+                        <span class="skill-tag zustand">Zustand</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                            </svg>
+                        </div>
+                        <h3>Backend & Database</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag nodejs">Node.js</span>
+                        <span class="skill-tag oracle">Oracle</span>
+                        <span class="skill-tag firebase">Firebase</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h3>Tools & DevOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag git">Git</span>
+                        <span class="skill-tag github">GitHub</span>
+                        <span class="skill-tag figma">Figma</span>
+                        <span class="skill-tag notion">Notion</span>
+                        <span class="skill-tag vite">Vite</span>
+                        <span class="skill-tag vercel">Vercel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Experience</span>
+                <h2 class="section-title">경험</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>동의대학교 컴퓨터공학과</h3>
+                            <span class="timeline-date">2023.03 ~ 2025.02</span>
+                        </div>
+                        <p class="timeline-description">
+                            컴퓨터공학 전공으로 프로그래밍 기초부터 심화까지 학습
+                        </p>
+                        <span class="timeline-tag">학력</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>동의대학교 과정</h3>
+                            <span class="timeline-date">2023.03.01 ~ 2024.12.21</span>
+                        </div>
+                        <p class="timeline-description">
+                            Project: 스마트 무드등 IoT<br>
+                            Project: 재고 관리 프로그램<br>
+                            Project: 마트 관리 프로그램
+                        </p>
+                        <span class="timeline-tag">교육</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>멋쟁이사자처럼</h3>
+                            <span class="timeline-date">2025.02.05 ~ 2025.08.08</span>
+                        </div>
+                        <p class="timeline-description">
+                            웹 서비스 프로젝트 기반 프론트엔드 트레이닝<br>
+                            [JavaScript, CSS, HTML, React, Next.js, Tailwind CSS]<br>
+                            웹 서비스 프로젝트 기반 프론트엔드 엔지니어 부트캠프<br>
+                            <br>
+                            Project: UI 프로젝트<br>
+                            Project: MEC 프로젝트<br>
+                            Project: 여행도감
+                        </p>
+                        <span class="timeline-tag">부트캠프</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Projects</span>
+                <h2 class="section-title">프로젝트</h2>
+            </div>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">전체</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="practice">Practice</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1: UI 프로젝트 -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <h3>UI 프로젝트</h3>
+                            <span class="project-date">2024.09 ~ 2024.10</span>
+                        </div>
+                        <p class="project-description">
+                            삼성 공식 홈페이지를 클론 코딩하여 HTML, CSS, JavaScript 등의 프론트엔드 기술을 연습하고 Git을 통한 협업 능력을 키운다.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="project-features">
+                            <ul>
+                                <li>메인 페이지, 로그인/회원가입 화면 구현</li>
+                                <li>마이 페이지 및 구매 페이지 UI 설계</li>
+                                <li>결제 페이지 흐름 고려한 레이아웃 구성</li>
+                            </ul>
+                        </div>
+                        <div class="project-buttons">
+                            <a href="https://friday13th.netlify.app/" target="_blank" class="project-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                                배포 사이트
+                            </a>
+                            <button class="project-btn image-btn" data-project="ui">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                                이미지
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: MEC 자바스크립트 프로젝트 -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-image">
+                        <div class="project-placeholder macos">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <h3>MEC (자바스크립트)</h3>
+                            <span class="project-date">2025.05 ~ 2025.05</span>
+                        </div>
+                        <p class="project-description">
+                            웹 환경에서 Mac OS 느낌의 데스크톱 UI를 직접 구현. Canvas, 위젯 구조, 상태 관리 등 브라우저에서 가능한 다양한 표현 방식을 실험.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-features">
+                            <ul>
+                                <li>Mac OS 느낌의 인터랙션 UI 구현</li>
+                                <li>데스크톱 위젯 및 메모장 기능</li>
+                                <li>Canvas를 활용한 화살 피하기 게임</li>
+                            </ul>
+                        </div>
+                        <a href="https://c1ass.netlify.app/" target="_blank"
+                            class="project-link">https://c1ass.netlify.app/</a>
+                        <div class="project-buttons">
+                            <button class="project-btn" onclick="window.open('https://c1ass.netlify.app/', '_blank')">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                                README
+                            </button>
+                            <button class="project-btn image-btn" data-project="mec">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                                이미지
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: 여행도감 -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-image">
+                        <div class="project-placeholder travel">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="10" r="3"></circle>
+                                <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 6.9 8 11.7z"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <h3>여행도감</h3>
+                            <span class="project-date">2025.07 ~ 2025.08</span>
+                        </div>
+                        <p class="project-description">
+                            사용자는 여행 일정을 시/도 단위로 계획하고, 네이버 지도 API를 통해 각 지역을 시각적으로 확인할 수 있으며, 친구들과 순쉽게 일정을 공유할 수 있습니다.
+                        </p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Zustand</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Next.js</span>
+                            <span>Vercel</span>
+                        </div>
+                        <div class="project-features">
+                            <ul>
+                                <li>네이버 지도 API 연동 여행 일정 관리</li>
+                                <li>Canvas를 활용한 여행 지도 시각화</li>
+                                <li>데스크톱/모바일 반응형 UI 구현</li>
+                            </ul>
+                        </div>
+                        <a href="https://final-6-6-pm.vercel.app" target="_blank"
+                            class="project-link">https://final-6-6-pm.vercel.app</a>
+                        <div class="project-buttons">
+                            <button class="project-btn"
+                                onclick="window.open('https://final-6-6-pm.vercel.app', '_blank')">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                                    <polyline points="10 9 9 9 8 9"></polyline>
+                                </svg>
+                                README
+                            </button>
+                            <button class="project-btn image-btn" data-project="travel">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                    <polyline points="21 15 16 10 5 21"></polyline>
+                                </svg>
+                                이미지
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 해본 프로젝트 (Practice Projects) -->
+                <div class="project-card practice-card" data-category="practice">
+                    <div class="project-image">
+                        <div class="project-placeholder practice">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-header">
+                            <h3>해본 프로젝트</h3>
+                            <span class="project-date">2023 ~ 2024</span>
+                        </div>
+                        <p class="project-description">
+                            대학교 과정에서 다양한 기술을 경험해보기 위해 진행한 프로젝트들입니다.
+                        </p>
+
+                        <div class="practice-projects-list">
+                            <div class="practice-item">
+                                <h4>🔦 스터디 무드등</h4>
+                                <p>시계, 타이머, 알람, 온도표시 등 다양한 기능을 수행하는 IoT 무드등</p>
+                                <div class="project-tech">
+                                    <span>Arduino</span>
+                                    <span>Flutter</span>
+                                    <span>Python</span>
+                                </div>
+                                <button class="project-btn image-btn" data-project="mood">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                        <polyline points="21 15 16 10 5 21"></polyline>
+                                    </svg>
+                                    이미지
+                                </button>
+                            </div>
+
+                            <div class="practice-item">
+                                <h4>🛒 마트 관리 프로그램</h4>
+                                <p>물품 관리, 결제 기능, 자동발주 기능이 포함된 마트 관리 시스템</p>
+                                <div class="project-tech">
+                                    <span>C#</span>
+                                    <span>Visual Studio</span>
+                                    <span>Oracle</span>
+                                </div>
+                                <button class="project-btn image-btn" data-project="mart">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                        <polyline points="21 15 16 10 5 21"></polyline>
+                                    </svg>
+                                    이미지
+                                </button>
+                            </div>
+
+                            <div class="practice-item">
+                                <h4>📦 재고 관리 프로그램</h4>
+                                <p>상품 등록, 재고 관리, 입출고 내역 확인이 가능한 프로그램</p>
+                                <div class="project-tech">
+                                    <span>C#</span>
+                                    <span>Visual Studio</span>
+                                    <span>MySQL</span>
+                                </div>
+                                <button class="project-btn image-btn" data-project="inventory">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                        <polyline points="21 15 16 10 5 21"></polyline>
+                                    </svg>
+                                    이미지
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2026 남주성. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#hero">Top</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
